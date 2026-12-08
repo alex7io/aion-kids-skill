@@ -1,11 +1,13 @@
-# AION Kids · AION 孩子守护
+# AION Kids
 
-Agent skill for drafting a family screen-time agreement and preparing changes for review in the AION parent PWA. The guardian authorizes device changes in AION.
+A portable Agent Skill for family screen-time agreements, local KSP setup and previewing rule changes for bound AION Kids phones. The entry point is [skills/aion-kids/SKILL.md](skills/aion-kids/SKILL.md).
 
-面向 AI Agent 的家庭屏幕约定与 AION 管控技能。Agent 可以整理家长想要的变更，家长在 AION 网页确认后由已绑定的 KSP 执行。
+## Draft status
 
-## Release draft / 发布草案
+Family planning works in any compatible Agent. The AION CLI can generate an unsigned preview from an authorized snapshot. Live changes require the corresponding parent PWA workflow, where the home owner confirms with their login PIN and checks device receipts. The Agent export, review and receipt UI are pending integration.
 
-This draft describes the proposed AION integration. Live device controls become available when the matching parent PWA and CLI workflow is released.
+Agents that load the open Agent Skills format can import the `skills/aion-kids` folder. The skill has no bundled executables, background jobs or MCP dependency.
 
-本草案记录技能和配套接口。远程管控随家长 PWA 和 CLI 的对应版本提供。
+## 中文简介
+
+「AION 孩子守护」支持起草家庭屏幕约定、解释 KSP 本机管控和可选家庭绑定，并为已绑定设备准备规则变更预览。当前为公开草案，家长 PWA 的 Agent 审阅界面接通后，设备规则由家长确认并查看逐台执行回执。
